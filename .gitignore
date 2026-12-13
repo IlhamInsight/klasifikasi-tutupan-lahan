@@ -1,0 +1,32 @@
+﻿# Python & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+*.ipynb
+
+# Environments, Secrets & SSL Certificates
+.env
+.env.*
+*.env
+!.env.example
+!*.example.env
+*.pem
+*.key
+*.crt
+*.cert
+.ssl_cert/
+rapiin_ssl/
+venv/
+.venv/
+env/
+
+# Logs & OS Metadata
+*.log
+logs/
+.DS_Store
+Thumbs.db
+desktop.ini
+# Khusus layanan ini
+outputs/
+
